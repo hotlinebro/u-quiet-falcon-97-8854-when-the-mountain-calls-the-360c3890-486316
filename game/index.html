@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  body { margin:0; background:#0b1220; color:#dbe7f5; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  #wrap { width:1240px; margin:14px auto; }
+  h1 { font-size:26px; margin:0 0 4px; letter-spacing:2px; color:#ffe9a8; }
+  #sub { color:#8fb4d8; margin-bottom:10px; font-size:14px; }
+  #layout { display:flex; gap:14px; }
+  #map { background:#101b2e; border:2px solid #33507a; padding:12px 14px; font-size:21px; line-height:1.18; white-space:pre; }
+  #side { width:340px; background:#101b2e; border:2px solid #33507a; padding:12px 14px; font-size:15px; line-height:1.45; white-space:pre-wrap; }
+  #log { margin-top:12px; background:#0e1728; border:2px solid #263f63; padding:10px 14px; font-size:15px; line-height:1.5; white-space:pre-wrap; min-height:96px; }
+  .k { color:#ffe9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <div id="sub">An ASCII roguelike of nine regions · arrows/WASD move · bump to fight · <span class="k">T</span> throw ration · <span class="k">B</span> brace · <span class="k">U</span> use gear · <span class="k">.</span> wait · <span class="k">R</span> new seed</div>
+  <div id="layout"><div id="map"></div><div id="side"></div></div>
+  <div id="log"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
